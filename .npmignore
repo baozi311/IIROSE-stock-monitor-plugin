@@ -1,0 +1,31 @@
+# 源代码（可选，如果不想发布源代码）
+# src/
+
+# 开发配置
+tsconfig.json
+tsconfig.tsbuildinfo
+
+# 测试文件
+tests/
+*.test.ts
+*.spec.ts
+
+# 文档（README.md 会自动包含）
+docs/
+
+# 开发工具配置
+.vscode/
+.idea/
+.editorconfig
+
+# Git 相关
+.git/
+.gitignore
+.gitattributes
+
+# CI/CD
+.github/
+
+# 其他
+*.md
+!README.md

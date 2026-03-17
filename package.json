@@ -1,22 +1,49 @@
 {
-  "name": "koishi-plugin-iirosestock",
-  "description": "",
-  "version": "0.0.1",
-  "main": "lib/index.js",
-  "typings": "lib/index.d.ts",
+  "name": "koishi-plugin-stock-monitor",
+  "version": "1.0.0",
+  "description": "将 IIROSE 股票数据发送到自定义监测网站的插件",
+  "main": "index.js",
   "files": [
     "lib",
-    "dist"
+    "src"
   ],
   "license": "MIT",
-  "scripts": {},
+  "author": "baozi311 <baozi311@example.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/baozi311/stock-monitor-plugin.git"
+  },
+  "homepage": "https://github.com/baozi311/stock-monitor-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/baozi311/stock-monitor-plugin/issues"
+  },
   "keywords": [
-    "chatbot",
     "koishi",
-    "plugin"
+    "plugin",
+    "iirose",
+    "stock",
+    "monitor",
+    "http",
+    "api"
   ],
-  "devDependencies": {},
+  "koishi": {
+    "description": {
+      "zh": "将 IIROSE 股票数据发送到自定义监测网站的插件",
+      "en": "Send IIROSE stock data to custom monitoring website"
+    },
+    "service": {
+      "required": ["http"]
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "koishi": "^4.18.0"
+  },
   "peerDependencies": {
-    "koishi": "^4.18.7"
+    "koishi": "^4.18.0"
   }
 }
