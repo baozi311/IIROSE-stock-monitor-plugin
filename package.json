@@ -2,7 +2,7 @@
   "name": "koishi-plugin-stock-monitor",
   "version": "1.0.0",
   "description": "将 IIROSE 股票数据发送到自定义监测网站的插件",
-  "main": "index.js",
+  "main": "lib/index.js",
   "files": [
     "lib",
     "src"
@@ -32,7 +32,9 @@
       "en": "Send IIROSE stock data to custom monitoring website"
     },
     "service": {
-      "required": ["http"]
+      "required": [
+        "http"
+      ]
     }
   },
   "scripts": {

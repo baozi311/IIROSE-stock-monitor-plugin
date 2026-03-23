@@ -19,7 +19,7 @@ export interface Config {
   enableLog: boolean
 }
 
-export const Config: Schema<Config> = Schema.object({
+export const schema: Schema<Config> = Schema.object({
   apiUrl: Schema.string()
     .required()
     .description('接收股票数据的服务器 API'),
@@ -70,9 +70,9 @@ export function apply(ctx: Context, config: Config) {
     for (let i = 0; i <= config.retry; i++) {
       try {
         if (config.enableLog) {
-          logger.info(`发送股票数据到: ${apiUrl}`)
+          // logger.info(`发送股票数据到: ${apiUrl}`)
           logger.info('发送数据: %o', data)
-          logger.info('请求方法: %s', config.method)
+          // logger.info('请求方法: %s', config.method)
         }
 
         let res
@@ -89,7 +89,7 @@ export function apply(ctx: Context, config: Config) {
         }
 
         if (config.enableLog) {
-          logger.info('发送成功: %o', res)
+          // logger.info('发送成功: %o', res)
         }
 
         return true
